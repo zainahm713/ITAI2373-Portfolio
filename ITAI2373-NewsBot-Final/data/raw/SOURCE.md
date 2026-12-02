@@ -1,0 +1,11 @@
+# Data and model provenance
+
+BBC classification data: Greene & Cunningham, “Practical Solutions to the Problem of Diagonal Dominance in Kernel Document Clustering”, ICML 2006. Original archive overview: https://mlg.ucd.ie/datasets/bbc.html . Final training mirror: https://storage.googleapis.com/learning-datasets/bbc-text.csv . The training script checks the full file SHA-256. BBC retains rights to its articles. Only fitted features, coefficients and aggregate evaluation are distributed here. Near-duplicate or same-event stories can still span the random split.
+
+Midterm: the separate Kaggle BBC classification training file and its 1,440-article usable corpus are documented at https://www.kaggle.com/competitions/learn-ai-bbc/data . Its executed notebook is preserved in docs. Published score file: https://github.com/zainahm713/ITAI2373-Portfolio/tree/main/ITAI2373-NewsBot-Midterm/results .
+
+Final dated archive: briefs.json contains project-written, two-sentence paraphrases of public NASA, ESA, Federal Reserve and Academy announcements. Each record includes the publication or ceremony date, publisher, original URL and source language. English and Spanish fields align by sentence position. The second-language texts are project-authored reference translations. They are not additional independent news articles. The ID fields are stable within this snapshot. The NASA English and Spanish feeds supplied eight source URLs. Opening an original URL is the route to the publisher's full wording.
+
+Semantic model: https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2 . The included quantized ONNX export and tokenizer come from https://huggingface.co/Xenova/all-MiniLM-L6-v2/tree/751bff37182d3f1213fa05d7196b954e230abad9 . See data/models/LICENSE-Apache-2.0.txt. Mean pooling follows the model card. The encoder was pretrained externally. The calibrated classifier was trained for this final project.
+
+VADER: Hutto & Gilbert (2014), https://github.com/cjhutto/vaderSentiment . Detection: https://pypi.org/project/langdetect/ . Optional public translation adapter: https://mymemory.translated.net/doc/spec.php . Fixed evaluation prompts and relevance sets were authored for this project. They are a small diagnostic, not an external benchmark.

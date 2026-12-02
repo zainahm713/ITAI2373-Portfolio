@@ -1,0 +1,226 @@
+[
+  {
+    "id": "SKY",
+    "date": "2026-12-01",
+    "language": "en",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
+    "title": "A December sky guide",
+    "en": [
+      "NASA highlighted the Geminid meteor shower in its December sky guide.",
+      "The guide also described a supermoon and the Europa Clipper spacecraft returning near Earth."
+    ],
+    "es": [
+      "La NASA destacó la lluvia de meteoros de las Gemínidas en su guía del cielo de diciembre.",
+      "La guía también describió una superluna y el regreso de la nave Europa Clipper a las proximidades de la Tierra."
+    ]
+  },
+  {
+    "id": "STARS",
+    "date": "2026-12-01",
+    "language": "en",
+    "source": "NASA",
+    "url": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/",
+    "title": "Hubble surveys a crowded star field",
+    "en": [
+      "The Hubble Space Telescope observed stars near the central bulge of the Milky Way.",
+      "These observations help researchers prepare for a Roman telescope survey that will search for planets."
+    ],
+    "es": [
+      "El telescopio espacial Hubble observó estrellas cerca del bulbo central de la Vía Láctea.",
+      "Estas observaciones ayudan a preparar un estudio del telescopio Roman que buscará planetas."
+    ]
+  },
+  {
+    "id": "STORM",
+    "date": "2026-12-01",
+    "language": "en",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/",
+    "title": "A coastal storm seen from space",
+    "en": [
+      "A storm brought heavy rain and flooding along the Atlantic coast of the United States.",
+      "After the clouds cleared, the Terra satellite observed the coastal waters."
+    ],
+    "es": [
+      "Una tormenta provocó fuertes lluvias e inundaciones en la costa atlántica de Estados Unidos.",
+      "Después de que se despejaran las nubes, el satélite Terra observó las aguas costeras."
+    ]
+  },
+  {
+    "id": "CARGO",
+    "date": "2026-11-29",
+    "language": "en",
+    "source": "NASA",
+    "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+    "title": "Supplies for the space station",
+    "en": [
+      "A Cygnus spacecraft launched with science equipment and supplies for the International Space Station.",
+      "Northrop Grumman carried about 11,000 pounds of cargo on the mission."
+    ],
+    "es": [
+      "Una nave Cygnus despegó con equipos científicos y suministros para la Estación Espacial Internacional.",
+      "Northrop Grumman transportó unas 11.000 libras de carga en la misión."
+    ]
+  },
+  {
+    "id": "CREW",
+    "date": "2026-11-09",
+    "language": "es",
+    "source": "NASA",
+    "url": "https://www.nasa.gov/news-release/la-nasa-busca-a-la-proxima-generacion-de-astronautas/",
+    "title": "Una convocatoria para astronautas",
+    "en": [
+      "NASA opened applications for a new group of astronauts.",
+      "The agency described training for work on the Moon and future exploration."
+    ],
+    "es": [
+      "La NASA abrió el plazo de solicitud para una nueva promoción de astronautas.",
+      "La agencia describió la preparación para trabajar en la Luna y para futuras misiones de exploración."
+    ]
+  },
+  {
+    "id": "STUDENT",
+    "date": "2026-11-09",
+    "language": "es",
+    "source": "NASA",
+    "url": "https://www.nasa.gov/news-release/la-nasa-destina-un-millon-de-dolares-al-reto-estudiantil-base-lunar/",
+    "title": "Un reto lunar para estudiantes",
+    "en": [
+      "NASA announced a million-dollar student challenge about a future lunar base.",
+      "School and college teams were invited to take part in the competition."
+    ],
+    "es": [
+      "La NASA anunció un concurso estudiantil de un millón de dólares sobre una futura base lunar.",
+      "La agencia invitó a participar a equipos de escuelas y universidades."
+    ]
+  },
+  {
+    "id": "TITAN",
+    "date": "2026-10-29",
+    "language": "es",
+    "source": "NASA",
+    "url": "https://www.nasa.gov/news-release/envia-tu-nombre-a-titan-a-bordo-de-la-mision-dragonfly-de-la-nasa/",
+    "title": "Nombres rumbo a Titán",
+    "en": [
+      "NASA invited people to send their names to Titan aboard the Dragonfly mission.",
+      "A microchip on the spacecraft will carry the names."
+    ],
+    "es": [
+      "La NASA invitó al público a enviar su nombre a Titán a bordo de la misión Dragonfly.",
+      "Un microchip situado en la nave llevará los nombres."
+    ]
+  },
+  {
+    "id": "HOUSTON",
+    "date": "2026-10-02",
+    "language": "es",
+    "source": "NASA",
+    "url": "https://www.nasa.gov/news-release/la-nasa-abre-solicitudes-para-proxima-promocion-de-directores-de-vuelo/",
+    "title": "Directores de vuelo en Houston",
+    "en": [
+      "NASA sought flight directors for mission control at Johnson Space Center in Houston.",
+      "The role involves leading teams that support human spaceflight."
+    ],
+    "es": [
+      "La NASA buscó directores de vuelo para el control de misiones del Centro Espacial Johnson en Houston.",
+      "El puesto implica dirigir equipos que apoyan los vuelos espaciales tripulados."
+    ]
+  },
+  {
+    "id": "DART",
+    "date": "2022-10-11",
+    "language": "en",
+    "source": "NASA",
+    "url": "https://www.nasa.gov/news-release/nasa-confirms-dart-mission-impact-changed-asteroids-motion-in-space/",
+    "title": "A change in the orbit of Dimorphos",
+    "en": [
+      "NASA reported that the DART impact shortened the orbit of Dimorphos by 32 minutes.",
+      "The asteroid circles the larger body Didymos."
+    ],
+    "es": [
+      "La NASA informó que el impacto de DART acortó en 32 minutos la órbita de Dimorphos.",
+      "El asteroide gira alrededor de un cuerpo mayor llamado Didymos."
+    ]
+  },
+  {
+    "id": "HERA",
+    "date": "2024-10-07",
+    "language": "es",
+    "source": "ESA",
+    "url": "https://www.esa.int/Space_in_Member_States/Spain/La_mision_de_defensa_planetaria_Hera_se_dirige_a_un_asteroide_ya_desviado",
+    "title": "Hera estudiará el asteroide desviado",
+    "en": [
+      "ESA launched Hera to study the asteroid Dimorphos following the DART impact.",
+      "The European mission will examine the effects of the collision up close."
+    ],
+    "es": [
+      "La ESA lanzó Hera para estudiar el asteroide Dimorphos después del impacto de DART.",
+      "La misión europea examinará de cerca los efectos de la colisión."
+    ]
+  },
+  {
+    "id": "FILM24",
+    "date": "2024-03-10",
+    "language": "en",
+    "source": "Academy",
+    "url": "https://www.oscars.org/oscars/ceremonies/2024",
+    "title": "The Academy recognizes Oppenheimer",
+    "en": [
+      "Oppenheimer won best picture at the Academy Awards.",
+      "Cillian Murphy won the leading actor award for his performance in the film."
+    ],
+    "es": [
+      "Oppenheimer ganó el premio a la mejor película en los Óscar.",
+      "Cillian Murphy ganó el premio al mejor actor protagonista por su interpretación en la película."
+    ]
+  },
+  {
+    "id": "FILM23",
+    "date": "2023-03-12",
+    "language": "en",
+    "source": "Academy",
+    "url": "https://www.oscars.org/oscars/ceremonies/2023",
+    "title": "Best picture at the 95th Oscars",
+    "en": [
+      "Everything Everywhere All at Once won best picture at the Academy Awards.",
+      "Michelle Yeoh won the leading actress award for the same film."
+    ],
+    "es": [
+      "Todo a la vez en todas partes ganó el premio a la mejor película en los Óscar.",
+      "Michelle Yeoh ganó el premio a la mejor actriz protagonista por la misma película."
+    ]
+  },
+  {
+    "id": "RATECUT",
+    "date": "2024-09-18",
+    "language": "en",
+    "source": "Federal Reserve",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240918a.htm",
+    "title": "US central bank cuts its target rate",
+    "en": [
+      "The Federal Reserve lowered its target range for the federal funds rate by half a percentage point.",
+      "The new range was 4.75 to 5 percent."
+    ],
+    "es": [
+      "La Reserva Federal redujo medio punto porcentual el rango objetivo de la tasa de fondos federales.",
+      "El nuevo rango fue del 4,75 al 5 por ciento."
+    ]
+  },
+  {
+    "id": "RATEHOLD",
+    "date": "2024-07-31",
+    "language": "en",
+    "source": "Federal Reserve",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240731a.htm",
+    "title": "US central bank holds its target rate",
+    "en": [
+      "The Federal Reserve kept its target range for the federal funds rate unchanged.",
+      "The range remained at 5.25 to 5.50 percent."
+    ],
+    "es": [
+      "La Reserva Federal mantuvo sin cambios el rango objetivo de la tasa de fondos federales.",
+      "El rango se mantuvo entre el 5,25 y el 5,50 por ciento."
+    ]
+  }
+]

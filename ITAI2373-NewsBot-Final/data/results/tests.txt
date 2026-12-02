@@ -1,0 +1,25 @@
+test_hierarchy (tests.test_classification.ClassificationTests.test_hierarchy) ... ok
+test_invalid_text (tests.test_classification.ClassificationTests.test_invalid_text) ... ok
+test_sentiment (tests.test_classification.ClassificationTests.test_sentiment) ... ok
+test_chart_export (tests.test_integration.WorkflowTests.test_chart_export) ... ok
+test_compare (tests.test_integration.WorkflowTests.test_compare) ... ok
+test_compound (tests.test_integration.WorkflowTests.test_compound) ... ok
+test_entities_and_spanish_analysis (tests.test_integration.WorkflowTests.test_entities_and_spanish_analysis) ... ok
+test_export (tests.test_integration.WorkflowTests.test_export) ... ok
+test_language_filter (tests.test_integration.WorkflowTests.test_language_filter) ... ok
+test_missing_and_reset (tests.test_integration.WorkflowTests.test_missing_and_reset) ... ok
+test_offline_unknown_translation (tests.test_integration.WorkflowTests.test_offline_unknown_translation) ... ok
+test_preference_isolation (tests.test_integration.WorkflowTests.test_preference_isolation) ... ok
+test_short_language (tests.test_integration.WorkflowTests.test_short_language) ... ok
+test_spanish_query_finds_english_source (tests.test_integration.WorkflowTests.test_spanish_query_finds_english_source) ... ok
+test_topic_drilldown (tests.test_integration.WorkflowTests.test_topic_drilldown) ... ok
+test_translation_state_and_source (tests.test_integration.WorkflowTests.test_translation_state_and_source) ... ok
+test_duplicate_id (tests.test_preprocessing.InputTests.test_duplicate_id) ... ok
+test_unicode_and_urls (tests.test_preprocessing.InputTests.test_unicode_and_urls) ... ok
+test_both_models (tests.test_topic_modeling.TopicTests.test_both_models) ... ok
+test_unknown_method (tests.test_topic_modeling.TopicTests.test_unknown_method) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 1.541s
+
+OK

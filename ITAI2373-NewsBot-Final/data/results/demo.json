@@ -1,0 +1,114 @@
+[
+  {
+    "question": "find asteroid impact",
+    "answer": {
+      "results": [
+        {
+          "id": "HERA",
+          "date": "2024-10-07",
+          "title": "Hera estudiará el asteroide desviado",
+          "url": "https://www.esa.int/Space_in_Member_States/Spain/La_mision_de_defensa_planetaria_Hera_se_dirige_a_un_asteroide_ya_desviado",
+          "similarity": 0.596
+        },
+        {
+          "id": "DART",
+          "date": "2022-10-11",
+          "title": "A change in the orbit of Dimorphos",
+          "url": "https://www.nasa.gov/news-release/nasa-confirms-dart-mission-impact-changed-asteroids-motion-in-space/",
+          "similarity": 0.5015
+        },
+        {
+          "id": "SKY",
+          "date": "2026-12-01",
+          "title": "A December sky guide",
+          "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
+          "similarity": 0.3566
+        }
+      ]
+    }
+  },
+  {
+    "question": "summarize the second one",
+    "answer": {
+      "text": "The asteroid circles the larger body Didymos.",
+      "method": "original",
+      "language": "en",
+      "id": "DART",
+      "sentence": 2,
+      "url": "https://www.nasa.gov/news-release/nasa-confirms-dart-mission-impact-changed-asteroids-motion-in-space/"
+    }
+  },
+  {
+    "question": "now in Spanish",
+    "answer": {
+      "text": "El asteroide gira alrededor de un cuerpo mayor llamado Didymos.",
+      "method": "aligned corpus",
+      "language": "es",
+      "id": "DART",
+      "sentence": 2,
+      "url": "https://www.nasa.gov/news-release/nasa-confirms-dart-mission-impact-changed-asteroids-motion-in-space/"
+    }
+  },
+  {
+    "question": "compare DART HERA",
+    "answer": {
+      "shared_names": [
+        "DART",
+        "Dimorphos"
+      ],
+      "sources": [
+        {
+          "id": "DART",
+          "publisher": "NASA",
+          "date": "2022-10-11",
+          "language": "en",
+          "lead": "NASA reported that the DART impact shortened the orbit of Dimorphos by 32 minutes.",
+          "url": "https://www.nasa.gov/news-release/nasa-confirms-dart-mission-impact-changed-asteroids-motion-in-space/"
+        },
+        {
+          "id": "HERA",
+          "publisher": "ESA",
+          "date": "2024-10-07",
+          "language": "es",
+          "lead": "La ESA lanzó Hera para estudiar el asteroide Dimorphos después del impacto de DART.",
+          "url": "https://www.esa.int/Space_in_Member_States/Spain/La_mision_de_defensa_planetaria_Hera_se_dirige_a_un_asteroide_ya_desviado"
+        }
+      ]
+    }
+  },
+  {
+    "question": "topics nmf 2",
+    "answer": {
+      "method": "nmf",
+      "topics": [
+        {
+          "topic": 2,
+          "terms": [
+            "federal",
+            "range",
+            "reserve",
+            "funds",
+            "rate",
+            "percent"
+          ],
+          "articles": [
+            "RATECUT",
+            "RATEHOLD"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "question": "insights",
+    "answer": {
+      "text": "3 briefs from NASA (2), ESA (1). Source dates span 2022-10-11 to 2026-12-01."
+    }
+  },
+  {
+    "question": "export",
+    "answer": {
+      "file": "data/results/example_export.json"
+    }
+  }
+]

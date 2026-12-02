@@ -1,0 +1,99 @@
+{
+  "input_rows": 2225,
+  "usable": 2124,
+  "train": 1593,
+  "test": 531,
+  "correct": 520,
+  "accuracy": 0.9792843691148776,
+  "macro_f1": 0.9789943680109243,
+  "log_loss": 0.05516775825924115,
+  "classes": [
+    "business",
+    "entertainment",
+    "politics",
+    "sport",
+    "tech"
+  ],
+  "confusion": [
+    [
+      122,
+      1,
+      1,
+      0,
+      2
+    ],
+    [
+      2,
+      89,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      100,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      125,
+      0
+    ],
+    [
+      3,
+      0,
+      0,
+      0,
+      84
+    ]
+  ],
+  "classification_report": {
+    "business": {
+      "precision": 0.953125,
+      "recall": 0.9682539682539683,
+      "f1-score": 0.9606299212598425,
+      "support": 126.0
+    },
+    "entertainment": {
+      "precision": 0.9888888888888889,
+      "recall": 0.967391304347826,
+      "f1-score": 0.978021978021978,
+      "support": 92.0
+    },
+    "politics": {
+      "precision": 0.9803921568627451,
+      "recall": 0.9900990099009901,
+      "f1-score": 0.9852216748768473,
+      "support": 101.0
+    },
+    "sport": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 125.0
+    },
+    "tech": {
+      "precision": 0.9767441860465116,
+      "recall": 0.9655172413793104,
+      "f1-score": 0.9710982658959537,
+      "support": 87.0
+    },
+    "accuracy": 0.9792843691148776,
+    "macro avg": {
+      "precision": 0.9798300463596291,
+      "recall": 0.978252304776419,
+      "f1-score": 0.9789943680109243,
+      "support": 531.0
+    },
+    "weighted avg": {
+      "precision": 0.9794122030262928,
+      "recall": 0.9792843691148776,
+      "f1-score": 0.9793038236389298,
+      "support": 531.0
+    }
+  }
+}

@@ -1,0 +1,4 @@
+case,language_pair,check,observation
+1,en-es,event and tense,"MyMemory returned pospuso and preserved postponement. Consejo fits a general council. Concejo is a more specific municipal reading."
+2,en-es,entity and action,"The output preserved the Moon and the past-tense observation."
+3,es-en,negation,"The English output retained unchanged and did not imply a cut or increase."

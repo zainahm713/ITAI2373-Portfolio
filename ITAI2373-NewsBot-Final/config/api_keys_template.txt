@@ -1,0 +1,1 @@
+No key is required for the offline CLI, bundled model or notebooks. Optional MyMemory public translation is enabled only by --live-translation. Do not send sensitive text to an external translation service.

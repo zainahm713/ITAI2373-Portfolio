@@ -1,0 +1,1 @@
+classifier.joblib contains the final BBC vectorizer, LinearSVC and calibration coefficients. scripts/train.py rebuilds it from the verified source CSV. minilm.onnx and tokenizer.json are the pinned Xenova quantized MiniLM export. Upstream model/revision links are in data/raw/SOURCE.md. License text is included here. Do not replace the tokenizer without matching its model.

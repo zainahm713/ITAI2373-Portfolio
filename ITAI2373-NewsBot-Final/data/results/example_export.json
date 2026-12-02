@@ -1,0 +1,58 @@
+{
+  "query": "asteroid impact",
+  "results": [
+    {
+      "id": "HERA",
+      "date": "2024-10-07",
+      "language": "es",
+      "source": "ESA",
+      "url": "https://www.esa.int/Space_in_Member_States/Spain/La_mision_de_defensa_planetaria_Hera_se_dirige_a_un_asteroide_ya_desviado",
+      "title": "Hera estudiará el asteroide desviado",
+      "en": [
+        "ESA launched Hera to study the asteroid Dimorphos following the DART impact.",
+        "The European mission will examine the effects of the collision up close."
+      ],
+      "es": [
+        "La ESA lanzó Hera para estudiar el asteroide Dimorphos después del impacto de DART.",
+        "La misión europea examinará de cerca los efectos de la colisión."
+      ],
+      "similarity": 0.596
+    },
+    {
+      "id": "DART",
+      "date": "2022-10-11",
+      "language": "en",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-confirms-dart-mission-impact-changed-asteroids-motion-in-space/",
+      "title": "A change in the orbit of Dimorphos",
+      "en": [
+        "NASA reported that the DART impact shortened the orbit of Dimorphos by 32 minutes.",
+        "The asteroid circles the larger body Didymos."
+      ],
+      "es": [
+        "La NASA informó que el impacto de DART acortó en 32 minutos la órbita de Dimorphos.",
+        "El asteroide gira alrededor de un cuerpo mayor llamado Didymos."
+      ],
+      "similarity": 0.5015
+    },
+    {
+      "id": "SKY",
+      "date": "2026-12-01",
+      "language": "en",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
+      "title": "A December sky guide",
+      "en": [
+        "NASA highlighted the Geminid meteor shower in its December sky guide.",
+        "The guide also described a supermoon and the Europa Clipper spacecraft returning near Earth."
+      ],
+      "es": [
+        "La NASA destacó la lluvia de meteoros de las Gemínidas en su guía del cielo de diciembre.",
+        "La guía también describió una superluna y el regreso de la nave Europa Clipper a las proximidades de la Tierra."
+      ],
+      "similarity": 0.3566
+    }
+  ],
+  "selected": "DART",
+  "sentence": 2
+}

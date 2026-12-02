@@ -1,0 +1,1 @@
+The app constructs normalized vectors in memory from the 14 dated briefs. Inspect data/results/brief_analysis.csv for the processed per-brief table and the topic assignment CSVs for clustering results. BBC source article text is excluded from this folder.

@@ -1,0 +1,15 @@
+id,date,source_language,detected,language_score,source_match,sentence,summary,desk,section,confidence,compound,tone
+SKY,2026-12-01,en,en,1.0,True,1,NASA highlighted the Geminid meteor shower in its December sky guide.,tech,science and technology,0.4536,0.0,neutral
+STARS,2026-12-01,en,en,1.0,True,1,The Hubble Space Telescope observed stars near the central bulge of the Milky Way.,tech,science and technology,0.4984,0.4019,positive
+STORM,2026-12-01,en,en,1.0,True,1,A storm brought heavy rain and flooding along the Atlantic coast of the United States.,sport,culture and leisure,0.7161,0.4939,positive
+CARGO,2026-11-29,en,en,1.0,True,1,A Cygnus spacecraft launched with science equipment and supplies for the International Space Station.,entertainment,culture and leisure,0.533,0.128,positive
+CREW,2026-11-09,es,es,1.0,True,1,La NASA abrió el plazo de solicitud para una nueva promoción de astronautas.,entertainment,culture and leisure,0.493,0.2263,positive
+STUDENT,2026-11-09,es,es,1.0,True,2,La agencia invitó a participar a equipos de escuelas y universidades.,entertainment,culture and leisure,0.7101,0.0772,positive
+TITAN,2026-10-29,es,es,1.0,True,2,Un microchip situado en la nave llevará los nombres.,business,public affairs,0.4699,0.0258,neutral
+HOUSTON,2026-10-02,es,es,1.0,True,1,La NASA buscó directores de vuelo para el control de misiones del Centro Espacial Johnson en Houston.,business,public affairs,0.5198,0.4019,positive
+DART,2022-10-11,en,en,1.0,True,2,The asteroid circles the larger body Didymos.,sport,culture and leisure,0.5125,0.0,neutral
+HERA,2024-10-07,es,es,1.0,True,2,La misión europea examinará de cerca los efectos de la colisión.,business,public affairs,0.6502,-0.25,negative
+FILM24,2024-03-10,en,en,1.0,True,1,Oppenheimer won best picture at the Academy Awards.,entertainment,culture and leisure,0.9879,0.959,positive
+FILM23,2023-03-12,en,en,1.0,True,1,Everything Everywhere All at Once won best picture at the Academy Awards.,entertainment,culture and leisure,0.9921,0.959,positive
+RATECUT,2024-09-18,en,en,1.0,True,1,The Federal Reserve lowered its target range for the federal funds rate by half a percentage point.,business,public affairs,0.9297,-0.128,negative
+RATEHOLD,2024-07-31,en,en,1.0,True,1,The Federal Reserve kept its target range for the federal funds rate unchanged.,business,public affairs,0.9084,0.0,neutral
